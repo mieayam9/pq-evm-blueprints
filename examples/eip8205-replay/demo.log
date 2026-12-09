@@ -1,0 +1,17 @@
+'EthLib.Consensus.processPreregistrationExpiry_bidAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthLib.Consensus.processPreregistrationExpiry_bidSlotAdvance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthLib.Consensus.processPreregistrationExpiry_bidAdvance_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+bid slot 15 → 16; epochs 1 → 2
+  Eager     (validator, builder): (#[(11, 3), (14, 3)], #[(23, 4), (24, 3)])
+  Coalesced (validator, builder): (#[(11, 3), (14, 3)], #[(23, 4), (24, 3)])
+  Queue entries inspected: eager 14, coalesced 8
+bid slot 16 → 15; epochs 2 → 1
+  Eager     (validator, builder): (#[(11, 3), (14, 3)], #[(23, 4), (24, 3)])
+  Coalesced (validator, builder): (#[(11, 3), (13, 2), (14, 3)], #[(22, 2), (23, 4), (24, 3)])
+  Queue entries inspected: eager 12, coalesced 8
+'_private.ReplayDemo.0.ReplayDemo.forwardFullState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.ReplayDemo.0.ReplayDemo.backwardDifferentState' depends on axioms: [propext, Classical.choice, Quot.sound]
